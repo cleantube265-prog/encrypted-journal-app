@@ -1,0 +1,15 @@
+name: encrypted_journal
+description: Encrypted Journal & Day Scheduler
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^9.0.0
+  encrypt: ^5.0.3
+
+flutter:
+  uses-material-design: true
